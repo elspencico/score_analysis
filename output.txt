@@ -1,0 +1,42 @@
+=== Students per Course ===
+        count
+course       
+Python      5
+SQL         5
+
+=== Top 3 Students by Score ===
+student  score
+  Grace     95
+  Alice     92
+  Diana     91
+
+=== Average Score per Course ===
+        avg_score
+course           
+Python       87.4
+SQL          81.2
+
+=== Average Hours Studied (Passed vs. Failed) ===
+        avg_hours
+status           
+failed       9.00
+passed      18.38
+
+=== Student Grades ===
+student grade
+  Alice     A
+    Bob     C
+Charlie     B
+  Diana     A
+    Eve     B
+  Frank     C
+  Grace     A
+  Henry     F
+   Iris     B
+   Jack     A
+
+=== Grade Distribution per Course ===
+grade   F  C  B  A
+course            
+Python  0  1  2  2
+SQL     1  1  1  2
